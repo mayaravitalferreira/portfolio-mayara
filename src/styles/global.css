@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+
+    --bg:#09090b;
+    --bg-secondary:#111118;
+    --purple:#8d3eff;
+    --purple-light:#b56cff;
+    --text:#ffffff;
+    --text-secondary:#cfcfcf;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    overflow-x:hidden;
+
+    position:relative;
+}
+
+/* Fundo Premium */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:600px;
+
+    height:600px;
+
+    background:radial-gradient(circle,
+    rgba(141,62,255,.30) 0%,
+    transparent 70%);
+
+    top:-220px;
+
+    left:-220px;
+
+    z-index:-2;
+}
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:700px;
+
+    height:700px;
+
+    background:radial-gradient(circle,
+    rgba(130,70,255,.22) 0%,
+    transparent 70%);
+
+    bottom:-250px;
+
+    right:-250px;
+
+    z-index:-2;
+}
+
+#root{
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* Luz central */
+
+#root::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:700px;
+
+    height:700px;
+
+    background:radial-gradient(circle,
+    rgba(141,62,255,.10),
+    transparent 70%);
+
+    top:250px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    z-index:-1;
+}
+
+/* Seleção de texto */
+
+::selection{
+
+    background:var(--purple);
+
+    color:white;
+}
+
+/* Scroll */
+
+::-webkit-scrollbar{
+
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+
+    background:#09090b;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--purple);
+
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--purple-light);
+}
+
+section{
+
+    position:relative;
+
+    z-index:2;
+}
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+}
+
+button{
+
+    font-family:'Poppins',sans-serif;
+
+    cursor:pointer;
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+}

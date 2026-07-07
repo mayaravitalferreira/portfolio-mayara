@@ -1,0 +1,41 @@
+.about{
+    padding:120px 10%;
+}
+
+.about h2{
+    font-size:42px;
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.about-card{
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:45px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    backdrop-filter:blur(15px);
+}
+
+.about-card p{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    margin-bottom:25px;
+
+    color:#d8d8d8;
+}
+
+.about strong{
+    color:#9c5dff;
+}
