@@ -18,61 +18,81 @@
 
 }
 
-body{
+body {
+    margin: 0;
 
-    font-family:'Poppins',sans-serif;
+    min-width: 320px;
 
-    background:var(--bg);
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(141, 62, 255, 0.14),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 85% 30%,
+            rgba(181, 108, 255, 0.10),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 50% 90%,
+            rgba(104, 40, 180, 0.10),
+            transparent 30%
+        ),
+        #080414;
 
-    color:var(--text);
+    color: white;
 
-    overflow-x:hidden;
+    font-family: 'Poppins', sans-serif;
 
-    position:relative;
+    overflow-x: hidden;
 }
 
 /* Fundo Premium */
 
-body::before{
+body::before {
+    content: "";
 
-    content:"";
+    position: fixed;
 
-    position:fixed;
+    width: 500px;
+    height: 500px;
 
-    width:600px;
+    top: 10%;
+    left: -250px;
 
-    height:600px;
+    background: rgba(141, 62, 255, 0.10);
 
-    background:radial-gradient(circle,
-    rgba(141,62,255,.30) 0%,
-    transparent 70%);
+    border-radius: 50%;
 
-    top:-220px;
+    filter: blur(120px);
 
-    left:-220px;
+    pointer-events: none;
 
-    z-index:-2;
+    z-index: -1;
 }
 
-body::after{
 
-    content:"";
+body::after {
+    content: "";
 
-    position:fixed;
+    position: fixed;
 
-    width:700px;
+    width: 450px;
+    height: 450px;
 
-    height:700px;
+    right: -220px;
+    bottom: 5%;
 
-    background:radial-gradient(circle,
-    rgba(130,70,255,.22) 0%,
-    transparent 70%);
+    background: rgba(181, 108, 255, 0.08);
 
-    bottom:-250px;
+    border-radius: 50%;
 
-    right:-250px;
+    filter: blur(120px);
 
-    z-index:-2;
+    pointer-events: none;
+
+    z-index: -1;
 }
 
 #root{

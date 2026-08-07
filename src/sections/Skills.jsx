@@ -1,4 +1,5 @@
 import "./Skills.css";
+
 import {
   FaJava,
   FaReact,
@@ -7,55 +8,115 @@ import {
   FaDocker
 } from "react-icons/fa";
 
-import { SiSpringboot, SiPostgresql } from "react-icons/si";
+import {
+  SiSpringboot,
+  SiPostgresql
+} from "react-icons/si";
+
 
 function Skills() {
-  return (
-    <section className="skills">
 
-      <h2>Tecnologias</h2>
+  const technologies = [
+    {
+      icon: <FaJava />,
+      name: "Java",
+      category: "Backend"
+    },
+
+    {
+      icon: <SiSpringboot />,
+      name: "Spring Boot",
+      category: "Backend"
+    },
+
+    {
+      icon: <FaReact />,
+      name: "React",
+      category: "Frontend"
+    },
+
+    {
+      icon: <SiPostgresql />,
+      name: "PostgreSQL",
+      category: "Banco de Dados"
+    },
+
+    {
+      icon: <FaDocker />,
+      name: "Docker",
+      category: "Ferramentas"
+    },
+
+    {
+      icon: <FaGitAlt />,
+      name: "Git",
+      category: "Versionamento"
+    },
+
+    {
+      icon: <FaGithub />,
+      name: "GitHub",
+      category: "Versionamento"
+    }
+  ];
+
+
+  return (
+    <section className="skills" id="habilidades">
+
+      <div className="section-header skills-header">
+
+        <span className="section-tag">
+          02 — Tecnologias
+        </span>
+
+        <h2>
+          Ferramentas que estou
+          <span> aprendendo</span>
+        </h2>
+
+        <p>
+          Tecnologias que venho estudando e utilizando
+          em projetos para colocar meus conhecimentos em prática.
+        </p>
+
+      </div>
+
 
       <div className="skills-grid">
 
-        <div className="skill-card">
-          <FaJava />
-          <span>Java</span>
-        </div>
+        {technologies.map((technology) => (
 
-        <div className="skill-card">
-          <SiSpringboot />
-          <span>Spring Boot</span>
-        </div>
+          <div
+            className="skill-card"
+            key={technology.name}
+          >
 
-        <div className="skill-card">
-          <FaReact />
-          <span>React</span>
-        </div>
+            <div className="skill-icon">
+              {technology.icon}
+            </div>
 
-        <div className="skill-card">
-          <SiPostgresql />
-          <span>PostgreSQL</span>
-        </div>
+            <div className="skill-info">
 
-        <div className="skill-card">
-          <FaDocker />
-          <span>Docker</span>
-        </div>
+              <h3>
+                {technology.name}
+              </h3>
 
-        <div className="skill-card">
-          <FaGitAlt />
-          <span>Git</span>
-        </div>
+              <span>
+                {technology.category}
+              </span>
 
-        <div className="skill-card">
-          <FaGithub />
-          <span>GitHub</span>
-        </div>
+            </div>
+
+          </div>
+
+        ))}
 
       </div>
 
     </section>
   );
 }
+
 
 export default Skills;

@@ -1,102 +1,239 @@
-.footer{
+.footer {
+    width: 100%;
 
-    padding:80px 10% 40px;
+    padding: 70px 10% 30px;
 
-    text-align:center;
+    position: relative;
 
-    border-top:1px solid rgba(255,255,255,.08);
+    border-top:
+        1px solid rgba(255,255,255,.06);
 
-    position:relative;
+    background:
+        rgba(5,2,14,.6);
 }
 
-.back-top{
 
-    width:60px;
+.footer-content {
+    max-width: 1200px;
 
-    height:60px;
-
-    border-radius:50%;
-
-    border:none;
-
-    background:#8d3eff;
-
-    color:white;
-
-    font-size:22px;
-
-    margin-bottom:35px;
-
-    transition:.35s;
+    margin: 0 auto;
 }
 
-.back-top:hover{
 
-    transform:translateY(-6px);
+/* =========================
+   PARTE PRINCIPAL
+========================= */
 
-    box-shadow:0 0 25px rgba(141,62,255,.5);
+.footer-main {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 40px;
+
+    padding-bottom: 45px;
 }
 
-.footer h2{
 
-    font-family:'Orbitron',sans-serif;
+.footer-brand h2 {
+    margin: 0;
 
-    font-size:32px;
+    font-family: 'Orbitron', sans-serif;
 
-    margin-bottom:15px;
+    font-size: 25px;
+
+    color: white;
 }
 
-.footer p{
 
-    color:#bfbfbf;
+.footer-brand h2 span {
+    color: #a65cff;
 
-    margin-bottom:35px;
+    text-shadow:
+        0 0 15px rgba(166,92,255,.35);
 }
 
-.footer-social{
 
-    display:flex;
+.footer-brand p {
+    max-width: 430px;
 
-    justify-content:center;
+    margin: 12px 0 0;
 
-    gap:20px;
+    color: #777784;
 
-    margin-bottom:35px;
+    font-size: 13px;
+
+    line-height: 1.7;
 }
 
-.footer-social a{
 
-    width:50px;
+/* =========================
+   REDES
+========================= */
 
-    height:50px;
+.footer-social {
+    display: flex;
 
-    border-radius:50%;
-
-    background:rgba(255,255,255,.05);
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    color:white;
-
-    font-size:20px;
-
-    transition:.3s;
+    gap: 12px;
 }
 
-.footer-social a:hover{
 
-    background:#8d3eff;
+.footer-social a {
+    width: 44px;
 
-    transform:translateY(-5px);
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: #858591;
+
+    background:
+        rgba(255,255,255,.025);
+
+    border:
+        1px solid rgba(255,255,255,.07);
+
+    text-decoration: none;
+
+    transition: .3s ease;
 }
 
-.footer span{
 
-    color:#888;
+.footer-social a:hover {
+    color: white;
 
-    font-size:14px;
+    transform: translateY(-4px);
+
+    border-color:
+        rgba(166,92,255,.4);
+
+    background:
+        rgba(141,62,255,.1);
+
+    box-shadow:
+        0 0 20px rgba(141,62,255,.15);
+}
+
+
+/* =========================
+   PARTE INFERIOR
+========================= */
+
+.footer-bottom {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding-top: 25px;
+
+    border-top:
+        1px solid rgba(255,255,255,.05);
+
+    color: #5f5f6a;
+
+    font-size: 11px;
+}
+
+
+/* =========================
+   BOTÃO VOLTAR AO TOPO
+========================= */
+
+.back-top {
+    position: absolute;
+
+    right: 10%;
+
+    top: -23px;
+
+    width: 46px;
+
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    border:
+        1px solid rgba(166,92,255,.3);
+
+    background:
+        #0d071c;
+
+    color: #b56cff;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+
+.back-top:hover {
+    color: white;
+
+    transform: translateY(-4px);
+
+    background:
+        #8d3eff;
+
+    box-shadow:
+        0 0 25px rgba(141,62,255,.3);
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 700px) {
+
+    .footer {
+        padding: 60px 7% 25px;
+    }
+
+    .footer-main {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 8px;
+    }
+
+    .back-top {
+        right: 7%;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .footer {
+        padding: 55px 6% 25px;
+    }
+
 }

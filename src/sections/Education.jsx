@@ -2,33 +2,118 @@ import "./Education.css";
 
 function Education() {
   return (
-    <section className="education">
-      <h2>Formação</h2>
+    <section className="education" id="formacao">
 
-      <div className="education-card">
+      <div className="section-header education-header">
 
-        <div className="education-item">
-          <h3>Sistemas de Informação</h3>
-          <span>Graduação</span>
+        <span className="section-tag">
+          04 — Formação
+        </span>
 
-          <p>
-            Atualmente cursando Sistemas de Informação, desenvolvendo
-            conhecimentos em programação, banco de dados,
-            engenharia de software e desenvolvimento web.
-          </p>
-        </div>
+        <h2>
+          Minha jornada de
+          <span> aprendizado</span>
+        </h2>
 
-        <div className="education-item">
-          <h3>Cursos Complementares</h3>
-
-          <p>
-            Estudos contínuos em Java, Spring Boot, React,
-            HTML, CSS, JavaScript, Git, GitHub,
-            Docker e PostgreSQL.
-          </p>
-        </div>
+        <p>
+          Minha formação acadêmica e os conhecimentos que venho
+          desenvolvendo ao longo da minha jornada em tecnologia.
+        </p>
 
       </div>
+
+
+      <div className="education-timeline">
+
+        <div className="education-line"></div>
+
+
+        <article className="education-item">
+
+          <div className="education-dot"></div>
+
+          <div className="education-card">
+
+            <div className="education-card-top">
+
+              <span className="education-icon">
+                🎓
+              </span>
+
+              <span className="education-status">
+                Em andamento
+              </span>
+
+            </div>
+
+
+            <div className="education-content">
+
+              <span className="education-type">
+                Graduação
+              </span>
+
+              <h3>
+                Sistemas de Informação
+              </h3>
+
+              <p>
+                Atualmente cursando Sistemas de Informação,
+                desenvolvendo conhecimentos em programação,
+                banco de dados, engenharia de software e
+                desenvolvimento web.
+              </p>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <article className="education-item">
+
+          <div className="education-dot"></div>
+
+          <div className="education-card">
+
+            <div className="education-card-top">
+
+              <span className="education-icon">
+                📚
+              </span>
+
+              <span className="education-status">
+                Estudos contínuos
+              </span>
+
+            </div>
+
+
+            <div className="education-content">
+
+              <span className="education-type">
+                Cursos Complementares
+              </span>
+
+              <h3>
+                Desenvolvimento de Software
+              </h3>
+
+              <p>
+                Estudos contínuos em Java, Spring Boot, React,
+                HTML, CSS, JavaScript, Git, GitHub, Docker
+                e PostgreSQL.
+              </p>
+
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
     </section>
   );
 }

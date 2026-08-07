@@ -4,18 +4,26 @@ import foto from "../assets/foto.jpg";
 import {
   FaGithub,
   FaLinkedin,
-  FaEnvelope
+  FaEnvelope,
+  FaArrowDown
 } from "react-icons/fa";
 
 function Hero() {
   return (
     <section className="hero" id="inicio">
 
+      {/* Lado esquerdo */}
       <div className="hero-left">
 
-        <span className="hero-tag">
-          👋 Olá, eu sou
-        </span>
+        <div className="hero-tag">
+          <span>👋</span>
+          Olá, eu sou
+        </div>
+
+        <div className="status-badge">
+          <span className="status-dot"></span>
+          Disponível para Estágio
+        </div>
 
         <h1>
           MAYARA
@@ -23,13 +31,14 @@ function Hero() {
           <span>FERREIRA</span>
         </h1>
 
-        <h2>Estudante de Sistemas de Informação</h2>
+        <h2>
+          Estudante de Sistemas de Informação
+        </h2>
 
-        <p>
-          Transformando aprendizado em projetos reais.
-          Atualmente estudando Java, Spring Boot,
-          React e desenvolvimento Full Stack,
-          buscando minha primeira oportunidade na área de TI.
+        <p className="hero-description">
+          Estudante de Sistemas de Informação apaixonada por
+          desenvolvimento web, criando aplicações modernas com
+          React, Java e Spring Boot.
         </p>
 
         <div className="hero-buttons">
@@ -38,7 +47,7 @@ function Hero() {
             Ver Projetos
           </a>
 
-         <a href="#contato" className="btn-secondary">
+          <a href="#contato" className="btn-secondary">
             Fale Comigo
           </a>
 
@@ -46,27 +55,47 @@ function Hero() {
 
         <div className="hero-social">
 
-          <a href="#">
+          <a
+            href="#"
+            aria-label="GitHub"
+          >
             <FaGithub />
           </a>
 
-          <a href="#">
+          <a
+            href="#"
+            aria-label="LinkedIn"
+          >
             <FaLinkedin />
           </a>
 
-          <a href="#">
+          <a
+            href="mailto:seuemail@gmail.com"
+            aria-label="E-mail"
+          >
             <FaEnvelope />
           </a>
 
         </div>
 
+        <a href="#sobre" className="hero-scroll">
+          <FaArrowDown />
+          <span>Role para descobrir mais</span>
+        </a>
+
       </div>
 
+
+      {/* Lado direito */}
       <div className="hero-right">
 
         <div className="photo-container">
 
           <div className="photo-glow"></div>
+
+          <div className="photo-ring photo-ring-one"></div>
+
+          <div className="photo-ring photo-ring-two"></div>
 
           <img
             src={foto}
