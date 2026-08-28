@@ -236,19 +236,56 @@
 @media (max-width: 600px) {
 
     .about {
-        padding: 80px 6%;
+        padding: 70px 6%;
     }
 
     .section-header {
-        margin-bottom: 40px;
+        margin-bottom: 35px;
+    }
+
+    .section-tag {
+        font-size: 12px;
+        letter-spacing: 1.5px;
+    }
+
+    .section-header h2 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .section-header p {
+        font-size: 14px;
+        line-height: 1.6;
     }
 
     .about-text {
-        padding: 25px;
+        padding: 22px;
+    }
+
+    .about-text p {
+        font-size: 15px;
+        line-height: 1.8;
+        margin-bottom: 22px;
     }
 
     .about-info-card {
-        padding: 20px;
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .about-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 22px;
+    }
+
+    .about-info-card h3 {
+        font-size: 16px;
+    }
+
+    .about-info-card p {
+        font-size: 13px;
+        line-height: 1.5;
     }
 
 }

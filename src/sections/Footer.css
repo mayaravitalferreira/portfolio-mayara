@@ -236,4 +236,33 @@
         padding: 55px 6% 25px;
     }
 
+    .footer-brand h2 {
+        font-size: 22px;
+    }
+
+    .footer-brand p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .footer-social {
+        gap: 10px;
+    }
+
+    .footer-social a {
+        width: 42px;
+        height: 42px;
+    }
+
+    .footer-bottom {
+        font-size: 10px;
+    }
+
+    .back-top {
+        right: 6%;
+        width: 42px;
+        height: 42px;
+        font-size: 14px;
+    }
+
 }

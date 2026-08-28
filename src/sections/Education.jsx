@@ -28,6 +28,8 @@ function Education() {
         <div className="education-line"></div>
 
 
+        {/* GRADUAÇÃO */}
+
         <article className="education-item">
 
           <div className="education-dot"></div>
@@ -70,6 +72,48 @@ function Education() {
 
         </article>
 
+        <article className="education-item">
+
+  <div className="education-dot"></div>
+
+  <div className="education-card">
+
+    <div className="education-card-top">
+
+      <span className="education-icon">
+        🤖
+      </span>
+
+      <span className="education-status">
+        Em andamento
+      </span>
+
+    </div>
+
+    <div className="education-content">
+
+      <span className="education-type">
+        Curso Complementar
+      </span>
+
+      <h3>
+        Inteligência Artificial
+      </h3>
+
+      <p>
+        Atualmente estudando Inteligência Artificial por meio da
+        plataforma do Bradesco, ampliando meus conhecimentos sobre
+        tecnologia e suas aplicações.
+      </p>
+
+    </div>
+
+  </div>
+
+</article>
+
+
+        {/* CURSOS COMPLEMENTARES */}
 
         <article className="education-item">
 
@@ -106,11 +150,18 @@ function Education() {
                 e PostgreSQL.
               </p>
 
+              <p>
+                <strong>Curso concluído:</strong>{" "}
+                Linguagem de Programação Python - Básico —
+                Escola Virtual, com carga horária de 18 horas.
+              </p>
+
             </div>
 
           </div>
 
         </article>
+
 
       </div>
 

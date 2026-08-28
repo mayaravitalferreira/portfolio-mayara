@@ -5,36 +5,39 @@ import {
   FaArrowUpRightFromSquare
 } from "react-icons/fa6";
 
-
 function Projects() {
 
   const projects = [
     {
       number: "01",
-      title: "Portfólio em React",
+      title: "ToDo List",
       description:
-        "Portfólio profissional desenvolvido em React para apresentar minhas habilidades, tecnologias e projetos.",
-      technologies: ["React", "CSS"],
-      status: "Em desenvolvimento",
-      type: "Frontend"
+        "Aplicação para gerenciamento de tarefas, desenvolvida com React no frontend e Java com Spring Boot no backend, utilizando API REST para comunicação.",
+      technologies: ["React", "Java", "Spring Boot", "API REST"],
+      status: "Projeto desenvolvido",
+      type: "Full Stack",
+      githubBackend: "https://github.com/mayaravitalferreira/todo-list-backend",
+      githubFrontend: "https://github.com/mayaravitalferreira/todo-list-frontend"
     },
 
     {
       number: "02",
-      title: "API com Spring Boot",
+      title: "Portfólio em React",
       description:
-        "Projeto para praticar desenvolvimento de APIs REST utilizando Java e Spring Boot.",
-      technologies: ["Java", "Spring Boot"],
-      status: "Em desenvolvimento",
-      type: "Backend"
+        "Portfólio profissional desenvolvido em React para apresentar minha formação, tecnologias, projetos e trajetória na área de tecnologia.",
+      technologies: ["React", "JavaScript", "CSS"],
+      status: "Publicado",
+      type: "Frontend",
+      github:
+        "https://github.com/mayaravitalferreira/portfolio-mayara"
     },
 
     {
       number: "03",
-      title: "Sistema de Login",
+      title: "Sistema de Gestão Acadêmica",
       description:
-        "Aplicação para estudo de autenticação de usuários utilizando Java.",
-      technologies: ["Java"],
+        "Projeto em desenvolvimento para gerenciamento acadêmico, com foco na aplicação prática de conceitos de backend, banco de dados e desenvolvimento de sistemas.",
+      technologies: ["Java", "Spring Boot", "PostgreSQL"],
       status: "Em desenvolvimento",
       type: "Backend"
     }
@@ -51,8 +54,8 @@ function Projects() {
         </span>
 
         <h2>
-          Projetos que estou
-          <span> construindo</span>
+          Projetos que 
+          <span> desenvolvi</span>
         </h2>
 
         <p>
@@ -111,36 +114,46 @@ function Projects() {
             </div>
 
 
-            <div className="project-footer">
+            <div className="project-actions">
 
-              <span className="project-status">
-                <span></span>
-                {project.status}
-              </span>
+  {project.github && (
+    <a
+      className="project-button"
+      href={project.github}
+      target="_blank"
+      rel="noreferrer"
+      title="Ver projeto no GitHub"
+    >
+      <FaGithub />
+    </a>
+  )}
 
-              <div className="project-actions">
+  {project.githubBackend && (
+    <a
+      className="project-button"
+      href={project.githubBackend}
+      target="_blank"
+      rel="noreferrer"
+      title="Ver backend no GitHub"
+    >
+      <FaGithub />
+    </a>
+  )}
 
-                <button
-                  className="project-button"
-                  type="button"
-                  disabled
-                  title="Projeto ainda em desenvolvimento"
-                >
-                  <FaGithub />
-                </button>
+  {project.githubFrontend && (
+    <a
+      className="project-button"
+      href={project.githubFrontend}
+      target="_blank"
+      rel="noreferrer"
+      title="Ver frontend no GitHub"
+    >
+      <FaArrowUpRightFromSquare />
+    </a>
+  )}
 
-                <button
-                  className="project-button"
-                  type="button"
-                  disabled
-                  title="Projeto ainda em desenvolvimento"
-                >
-                  <FaArrowUpRightFromSquare />
-                </button>
+</div>
 
-              </div>
-
-            </div>
 
           </article>
 
@@ -151,6 +164,5 @@ function Projects() {
     </section>
   );
 }
-
 
 export default Projects;

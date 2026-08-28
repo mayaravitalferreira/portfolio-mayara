@@ -1,6 +1,9 @@
+import { useState } from "react";
 import "./Navbar.css";
 
 function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <header className="navbar">
 
@@ -8,59 +11,55 @@ function Navbar() {
         &lt;/&gt; Mayara<span>.dev</span>
       </div>
 
+      <nav className={menuOpen ? "menu nav-open" : "menu"}>
+        <a href="#inicio" onClick={() => setMenuOpen(false)}>
+          Início
+        </a>
 
-      <nav>
+        <a href="#sobre" onClick={() => setMenuOpen(false)}>
+          Sobre
+        </a>
 
-        <ul className="menu">
+        <a href="#habilidades" onClick={() => setMenuOpen(false)}>
+          Tecnologias
+        </a>
 
-          <li>
-            <a href="#inicio">
-              Início
-            </a>
-          </li>
+        <a href="#projetos" onClick={() => setMenuOpen(false)}>
+          Projetos
+        </a>
 
-          <li>
-            <a href="#sobre">
-              Sobre
-            </a>
-          </li>
+        <a href="#formacao" onClick={() => setMenuOpen(false)}>
+          Formação
+        </a>
 
-          <li>
-            <a href="#habilidades">
-              Tecnologias
-            </a>
-          </li>
+        <a href="#contato" onClick={() => setMenuOpen(false)}>
+          Contato
+        </a>
 
-          <li>
-            <a href="#projetos">
-              Projetos
-            </a>
-          </li>
-
-          <li>
-            <a href="#formacao">
-              Formação
-            </a>
-          </li>
-
-          <li>
-            <a href="#contato">
-              Contato
-            </a>
-          </li>
-
-        </ul>
-
+        <a
+          href="/Curriculo_Mayara_Ferreira.pdf"
+          className="btn-cv mobile-cv"
+          download="Curriculo_Mayara_Ferreira.pdf"
+        >
+          Currículo
+        </a>
       </nav>
 
-
       <a
-  href="/Curriculo_Mayara_Ferreira.pdf"
-  className="btn-cv"
-  download="Curriculo_Mayara_Ferreira.pdf"
->
-  Currículo
-</a>
+        href="/Curriculo_Mayara_Ferreira.pdf"
+        className="btn-cv desktop-cv"
+        download="Curriculo_Mayara_Ferreira.pdf"
+      >
+        Currículo
+      </a>
+
+      <button
+        className="menu-toggle"
+        onClick={() => setMenuOpen(!menuOpen)}
+        aria-label="Abrir menu"
+      >
+        ☰
+      </button>
 
     </header>
   );

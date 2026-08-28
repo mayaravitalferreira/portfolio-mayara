@@ -33,7 +33,7 @@ function Footer() {
 
             <p>
               Estudante de Sistemas de Informação,
-              apaixonada por tecnologia e desenvolvimento.
+              construindo minha trajetória na área de tecnologia.
             </p>
 
           </div>

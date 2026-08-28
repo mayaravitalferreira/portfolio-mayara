@@ -1,29 +1,28 @@
 import "./Hero.css";
-import foto from "../assets/foto.jpg";
+import foto from "../assets/Foto.jpeg";
 
 import {
   FaGithub,
   FaLinkedin,
-  FaEnvelope,
-  FaArrowDown
+  FaEnvelope
 } from "react-icons/fa";
 
 function Hero() {
   return (
     <section className="hero" id="inicio">
 
-      {/* Lado esquerdo */}
       <div className="hero-left">
 
-        <div className="hero-tag">
-          <span>👋</span>
-          Olá, eu sou
-        </div>
-
+        
         <div className="status-badge">
           <span className="status-dot"></span>
           Disponível para Estágio
         </div>
+
+        <span className="hero-tag">
+          👋 Olá, eu sou
+        </span>
+
 
         <h1>
           MAYARA
@@ -36,9 +35,9 @@ function Hero() {
         </h2>
 
         <p className="hero-description">
-          Estudante de Sistemas de Informação apaixonada por
-          desenvolvimento web, criando aplicações modernas com
-          React, Java e Spring Boot.
+          Sou estudante de Sistemas de Informação e estou construindo
+          minha trajetória na área de tecnologia, com foco em desenvolvimento
+          de aplicações e aprendizado contínuo.
         </p>
 
         <div className="hero-buttons">
@@ -53,24 +52,32 @@ function Hero() {
 
         </div>
 
+        <div className="hero-scroll">
+          ↓ Role para descobrir mais
+        </div>
+
         <div className="hero-social">
 
           <a
-            href="#"
+            href="https://github.com/mayaravitalferreira"
+            target="_blank"
+            rel="noreferrer"
             aria-label="GitHub"
           >
             <FaGithub />
           </a>
 
           <a
-            href="#"
+            href="https://linkedin.com/in/mayara-ferreira-29b3353aa/"
+            target="_blank"
+            rel="noreferrer"
             aria-label="LinkedIn"
           >
             <FaLinkedin />
           </a>
 
           <a
-            href="mailto:seuemail@gmail.com"
+            href="mailto:mayaravitalferreira@gmail.com"
             aria-label="E-mail"
           >
             <FaEnvelope />
@@ -78,28 +85,17 @@ function Hero() {
 
         </div>
 
-        <a href="#sobre" className="hero-scroll">
-          <FaArrowDown />
-          <span>Role para descobrir mais</span>
-        </a>
-
       </div>
 
-
-      {/* Lado direito */}
       <div className="hero-right">
 
         <div className="photo-container">
 
           <div className="photo-glow"></div>
 
-          <div className="photo-ring photo-ring-one"></div>
-
-          <div className="photo-ring photo-ring-two"></div>
-
           <img
             src={foto}
-            alt="Mayara Ferreira"
+            alt="Foto de Mayara Ferreira"
             className="hero-photo"
           />
 

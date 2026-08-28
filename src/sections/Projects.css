@@ -344,11 +344,29 @@
     background:
         rgba(255,255,255,.025);
 
-    color: #666673;
+    color: #b56cff;
 
-    cursor: not-allowed;
+    cursor: pointer;
+
+    text-decoration: none;
+
+    transition: .3s ease;
 }
 
+.project-button:hover {
+    color: #ffffff;
+
+    background:
+        rgba(141,62,255,.15);
+
+    border-color:
+        rgba(166,92,255,.4);
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 20px rgba(141,62,255,.2);
+}
 
 .project-button svg {
     font-size: 14px;

@@ -301,14 +301,50 @@
         padding: 80px 6%;
     }
 
+    .education-header {
+        margin-bottom: 40px;
+    }
+
+    .education-header h2 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .education-header p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .education-card {
+        padding: 20px;
+    }
+
     .education-card-top {
         align-items: flex-start;
-
         flex-direction: column;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .education-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 22px;
+    }
+
+    .education-status {
+        font-size: 10px;
+        padding: 6px 11px;
     }
 
     .education-content h3 {
         font-size: 21px;
+        line-height: 1.3;
+    }
+
+    .education-content p {
+        font-size: 14px;
+        line-height: 1.75;
     }
 
 }

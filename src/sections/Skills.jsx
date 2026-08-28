@@ -10,7 +10,8 @@ import {
 
 import {
   SiSpringboot,
-  SiPostgresql
+  SiPostgresql,
+  SiPython
 } from "react-icons/si";
 
 
@@ -27,6 +28,12 @@ function Skills() {
       icon: <SiSpringboot />,
       name: "Spring Boot",
       category: "Backend"
+    },
+
+    {
+      icon: <SiPython />,
+      name: "Python",
+      category: "Básico"
     },
 
     {

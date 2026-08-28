@@ -5,7 +5,10 @@ function About() {
     <section className="about" id="sobre">
 
       <div className="section-header">
-        <span className="section-tag">01 — Sobre mim</span>
+
+        <span className="section-tag">
+          01 — Sobre mim
+        </span>
 
         <h2>
           Conheça um pouco
@@ -16,6 +19,7 @@ function About() {
           Estou construindo minha carreira através de aprendizado,
           prática e projetos.
         </p>
+
       </div>
 
 
@@ -24,19 +28,22 @@ function About() {
         <div className="about-text">
 
           <p>
-            Sou estudante de <strong>Sistemas de Informação</strong> e estou em
-            busca da minha primeira oportunidade na área de Tecnologia.
+            Sou estudante de <strong>Sistemas de Informação</strong> e estou
+            em busca da minha primeira oportunidade na área de Tecnologia.
+            Tenho interesse em desenvolvimento de software e venho explorando
+            diferentes áreas para descobrir onde posso me desenvolver ainda mais.
           </p>
 
           <p>
-            Tenho estudado Java, Spring Boot, React, APIs REST,
-            PostgreSQL e Docker, sempre buscando evoluir e construir
-            projetos que fortaleçam meu aprendizado.
+            Durante meus estudos, venho praticando com Java, Spring Boot,
+            React, APIs REST, PostgreSQL e Docker, desenvolvendo projetos
+            para transformar o conhecimento teórico em experiência prática.
           </p>
 
           <p>
-            Acredito que dedicação, curiosidade e aprendizado constante
-            são as melhores ferramentas para crescer como desenvolvedora.
+            Sou uma pessoa dedicada, curiosa e estou sempre buscando aprender
+            algo novo. Acredito que cada projeto é uma oportunidade de evoluir,
+            adquirir experiência e me preparar para os desafios da área de tecnologia.
           </p>
 
         </div>
@@ -46,14 +53,20 @@ function About() {
 
           <div className="about-info-card">
 
-            <span className="about-icon">🎓</span>
+            <span className="about-icon">
+              🎓
+            </span>
 
             <div>
-              <h3>Formação</h3>
+
+              <h3>
+                Formação
+              </h3>
 
               <p>
                 Sistemas de Informação
               </p>
+
             </div>
 
           </div>
@@ -61,14 +74,20 @@ function About() {
 
           <div className="about-info-card">
 
-            <span className="about-icon">💻</span>
+            <span className="about-icon">
+              💻
+            </span>
 
             <div>
-              <h3>Estudos</h3>
+
+              <h3>
+                Estudos
+              </h3>
 
               <p>
                 Java, React e Spring Boot
               </p>
+
             </div>
 
           </div>
@@ -76,14 +95,20 @@ function About() {
 
           <div className="about-info-card">
 
-            <span className="about-icon">🚀</span>
+            <span className="about-icon">
+              🚀
+            </span>
 
             <div>
-              <h3>Objetivo</h3>
+
+              <h3>
+                Objetivo
+              </h3>
 
               <p>
                 Primeira oportunidade em Tecnologia
               </p>
+
             </div>
 
           </div>

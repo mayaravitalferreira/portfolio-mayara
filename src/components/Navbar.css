@@ -1,96 +1,280 @@
-.navbar{
+/* =========================
+   NAVBAR
+========================= */
 
-    width:92%;
-    height:78px;
+.navbar {
+    width: 92%;
+    height: 78px;
 
-    position:fixed;
+    position: fixed;
+    top: 20px;
+    left: 50%;
 
-    top:20px;
-    left:50%;
+    transform: translateX(-50%);
 
-    transform:translateX(-50%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+    padding: 0 35px;
 
-    padding:0 35px;
+    border-radius: 22px;
 
-    border-radius:22px;
+    background: rgba(15, 15, 25, 0.55);
 
-    background:rgba(15,15,25,.55);
+    backdrop-filter: blur(18px);
 
-    backdrop-filter:blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
 
-    border:1px solid rgba(255,255,255,.08);
+    z-index: 999;
 
-    z-index:999;
+    box-sizing: border-box;
 }
 
-.logo{
 
-    font-size:28px;
+/* =========================
+   LOGO
+========================= */
 
-    font-family:'Orbitron',sans-serif;
+.logo {
+    font-size: 28px;
 
-    font-weight:700;
+    font-family: "Orbitron", sans-serif;
 
-    color:white;
+    font-weight: 700;
+
+    color: white;
+
+    white-space: nowrap;
 }
 
-.logo span{
-
-    color:#9c5dff;
+.logo span {
+    color: #9c5dff;
 }
 
-.menu{
 
-    display:flex;
+/* =========================
+   MENU
+========================= */
 
-    list-style:none;
+.menu {
+    display: flex;
 
-    gap:40px;
+    list-style: none;
+
+    gap: 40px;
+
+    align-items: center;
+
+    margin: 0;
+    padding: 0;
 }
 
-.menu a{
+.menu a {
+    color: #ddd;
 
-    color:#ddd;
+    text-decoration: none;
 
-    text-decoration:none;
+    font-size: 16px;
 
-    font-size:16px;
-
-    transition:.35s;
+    transition: 0.35s;
 }
 
-.menu a:hover{
-
-    color:#b56cff;
+.menu a:hover {
+    color: #b56cff;
 }
 
-.btn-cv{
 
-    padding:14px 30px;
+/* =========================
+   BOTÃO CURRÍCULO
+========================= */
 
-    border-radius:40px;
+.btn-cv {
+    padding: 14px 30px;
 
-    text-decoration:none;
+    border-radius: 40px;
 
-    color:white;
+    text-decoration: none;
 
-    background:linear-gradient(
-    135deg,
-    #8d3eff,
-    #b56cff);
+    color: white;
 
-    font-weight:600;
+    background: linear-gradient(
+        135deg,
+        #8d3eff,
+        #b56cff
+    );
 
-    transition:.35s;
+    font-weight: 600;
+
+    transition: 0.35s;
 }
 
-.btn-cv:hover{
+.btn-cv:hover {
+    transform: translateY(-3px);
 
-    transform:translateY(-3px);
+    box-shadow: 0 0 25px rgba(141, 62, 255, 0.45);
+}
 
-    box-shadow:0 0 25px rgba(141,62,255,.45);
+
+/* =========================
+   BOTÃO MENU MOBILE
+========================= */
+
+.menu-toggle {
+    display: none;
+
+    background: none;
+
+    border: none;
+
+    color: white;
+
+    font-size: 30px;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   CURRÍCULO MOBILE
+========================= */
+
+.mobile-cv {
+    display: none;
+}
+
+
+/* =========================
+   TABLET / CELULAR
+========================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        width: 88%;
+        height: 70px;
+
+        padding: 0 20px;
+
+        border-radius: 20px;
+    }
+
+
+    .logo {
+        font-size: 22px;
+    }
+
+
+    /* Mostra o botão ☰ */
+
+    .menu-toggle {
+        display: block;
+
+        z-index: 1001;
+    }
+
+
+    /* Esconde currículo de desktop */
+
+    .desktop-cv {
+        display: none;
+    }
+
+
+    /* Menu fechado */
+
+    .menu {
+        display: none;
+
+        position: absolute;
+
+        top: 80px;
+        left: 0;
+
+        width: 100%;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 20px;
+
+        padding: 25px 0;
+
+        border-radius: 20px;
+
+        background: rgba(15, 15, 25, 0.95);
+
+        backdrop-filter: blur(18px);
+
+        border: 1px solid rgba(255, 255, 255, 0.08);
+
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+
+        box-sizing: border-box;
+
+        z-index: 1000;
+    }
+
+
+    /* Menu aberto */
+
+    .menu.nav-open {
+        display: flex;
+    }
+
+
+    .menu a {
+        font-size: 16px;
+
+        white-space: nowrap;
+    }
+
+
+    /* Currículo dentro do menu */
+
+    .mobile-cv {
+        display: block;
+
+        width: 70%;
+
+        text-align: center;
+
+        padding: 12px 20px;
+
+        box-sizing: border-box;
+    }
+}
+
+
+/* =========================
+   CELULAR PEQUENO
+========================= */
+
+@media (max-width: 500px) {
+
+    .navbar {
+        width: 92%;
+
+        height: 65px;
+
+        top: 15px;
+
+        padding: 0 16px;
+    }
+
+
+    .logo {
+        font-size: 20px;
+    }
+
+
+    .menu-toggle {
+        font-size: 28px;
+    }
+
+
+    .hero {
+        padding-top: 150px;
+    }
 }
